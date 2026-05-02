@@ -1,0 +1,36 @@
+from turtle import *
+from time import *
+hideturtle()
+speed(0)
+def light_on(color1, y):
+   color(color1)
+   penup()
+   goto(0, y)
+   pendown()
+   begin_fill()
+   circle(35)
+   end_fill()
+def light_off(color1, y):
+   color('dark'+ color1)
+   penup()
+   goto(0, y)
+   pendown()
+   begin_fill()
+   circle(35)
+   end_fill()
+
+while True:
+    light_on('red', 100)
+    light_off('goldenrod', 0)
+    light_off('olivegreen', -100)
+    sleep(30)
+    light_off('red', 100)
+    light_on('gold', 0)
+    light_off('olivegreen', -100)
+    sleep(5)
+    light_off('red', 100)
+    light_off('goldenrod', 0)
+    light_on('green', -100)
+    sleep(45)
+exitonclick()
+hideturtle()
